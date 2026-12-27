@@ -1,4 +1,4 @@
-# Zafarrancho en Sacedón
+# GTA Sacedón
 
 Juego para el navegador ambientado en Sacedón (Guadalajara). Aquí solo está la versión lista para jugar.
 
